@@ -137,7 +137,7 @@ def make_figure(output_dir: Path):
     ax_b.annotate('', xy=(tx, results[idx]-0.015),
                   xytext=(tx, understanding[idx]+0.012),
                   arrowprops={'arrowstyle': '<->', 'color': AMBER, 'lw': 1.7})
-    ax_b.text(0.695, 0.66, 'Potential\\nunderstanding gap',
+    ax_b.text(0.695, 0.66, 'Potential\nunderstanding gap',
               color=AMBER, fontsize=9.8, va='center', ha='left')
 
     fig.text(0.5, 0.055,
