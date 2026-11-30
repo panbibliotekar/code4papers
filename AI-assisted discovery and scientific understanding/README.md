@@ -17,12 +17,6 @@ python -m pip install "matplotlib>=3.7" "numpy>=1.24"
 python figure1_discovery_understanding.py
 ```
 
-The script saves three files alongside itself:
-
-- `figure1_discovery_understanding.pdf` — vector publication version;
-- `figure1_discovery_understanding.svg` — editable vector version;
-- `figure1_discovery_understanding.png` — high-resolution (320 dpi) raster preview.
-
 ## Suggested caption
 
 **Figure 1. Conceptual models of the relationship between scientific discovery and human understanding in the era of generative AI.** (A) Idealised pathways illustrating the possible temporal separation of discovery, verification and understanding. (B) Hypothetical divergence between the accumulation of scientific results and advances in human understanding. *Note:* Both pathways may occur with or without AI assistance. The curves are illustrative and do not represent empirical data or quantitative predictions. Generative AI may also facilitate scientific understanding.
